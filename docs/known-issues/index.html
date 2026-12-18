@@ -13,11 +13,18 @@
   <main id="main" class="page"><div class="content">
     <div class="eyebrow">Product status</div><h1>Known issues and limits</h1>
     <p class="lede">Check whether a problem is a confirmed bug, a documented data limit, or a Power BI environment restriction.</p>
-    <p class="meta"><strong>Version scope:</strong> Threadseer 1.1.0.9 &middot; <strong>Last reviewed:</strong> November 20, 2026</p>
+    <p class="meta"><strong>Version scope:</strong> Threadseer 1.2.0.0 &middot; <strong>Last reviewed:</strong> December 18, 2026</p>
 
     <h2>Known issues</h2>
     <p>The public GitHub tracker lists confirmed current bugs with the <em>known issue</em> label. If the filtered list is empty, there are no confirmed open issues with that label.</p>
     <div class="actions"><a class="button" href="https://github.com/wittenauer-software/threadseer-support/issues?q=is%3Aissue+is%3Aopen+label%3A%22known+issue%22">View open known issues</a><a class="button secondary" href="https://github.com/wittenauer-software/threadseer-support/issues">Browse all issues</a></div>
+
+    <h2 id="simulate">Interpreting Simulate</h2>
+    <p>Estimates use the routes and timings in the analyzed data. The starting assumption is enough capacity for today’s work. Check whether the observed time represents hands-on work. Supply missing times and adjust staffing in the planning settings when you have better information.</p>
+    <p>A red step has work it cannot finish at the tested workload. Its incoming line can flag that same shortfall. Reducing a wait alone saves elapsed time without adding capacity. Staffing the receiving team can clear the warning without changing the wait. The weekly gap counts cases once, even when they visit a step repeatedly.</p>
+    <p>If you add staff and the weekly gap stays the same, follow the next red step. More work may now be waiting there. A step can turn red again as more routes reach it. Its suggested hours cover the work reaching it now unless the button says <strong>all planned work</strong> or <strong>this variant</strong>. <strong>Hours still needed</strong> in Compare includes work held up earlier.</p>
+    <p>Automating a step assumes instant processing without manual effort. Automating a handoff removes only its wait. Neither change alone defines how much extra demand to test. Set a weekly target to try more work. Hours freed at today’s volume may be used up by those extra cases.</p>
+    <p>Review saved scenarios when data changes. If a step or path can no longer be matched, revisit the original selection or create a new plan. The draft resets when you reanalyze or reload. Keep a scenario by saving it and the report in edit mode.</p>
 
     <h2>Report filtering</h2>
     <p>Case-cohort report filters support up to 25,000 distinct Case ID values and a 1 MB payload. Larger selections stay internal or use an available exact-event selection, with the active behavior stated in the visual. Date-valued Case IDs or an unresolved source column can require that fallback. Threadseer never sends a truncated case cohort. Reanalyze a stale snapshot before filtering the report from it. Report totals can include source records excluded from the mined snapshot by data-quality rules.</p>

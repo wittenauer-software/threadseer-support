@@ -14,7 +14,7 @@
     <div class="eyebrow">Quick-start guide</div>
     <h1>Getting started with Threadseer</h1>
     <p class="lede">Add one visual, map three fields, and see the paths your work actually follows. Your report and process data stay in Power BI and are not sent to us.</p>
-    <p class="meta"><strong>Version scope:</strong> Threadseer 1.1.0.9 &middot; <strong>Last reviewed:</strong> November 20, 2026</p>
+    <p class="meta"><strong>Version scope:</strong> Threadseer 1.2.0.0 &middot; <strong>Last reviewed:</strong> December 18, 2026</p>
 
     <h2>Start in three steps</h2>
     <div class="grid steps-grid">
@@ -89,6 +89,24 @@
       <article class="card"><h3>Find delays and rework</h3><p><strong>Drivers</strong> shows where queue wait, processing time, or rework is concentrated. <strong>Bottlenecks</strong> summarizes delay evidence. <strong>Rework</strong> finds repeated steps and return loops. <strong>Improve</strong> explores regularity, handoffs, resources, and shortcuts without making causal, staffing, compliance, or return-on-investment claims.</p></article>
       <article class="card"><h3>Investigate the evidence</h3><p><strong>Cases</strong> traces results back to matching cases and a selected timeline. <strong>Data Quality</strong> explains excluded, normalized, and retained input conditions so data problems remain visible.</p></article>
     </div>
+
+    <h2 id="simulate">Try a change in Simulate</h2>
+    <p>Would a faster review help more cases finish each week? Open <strong>Simulate</strong> after analysis. The first five numbers describe the current process before you change anything.</p>
+    <ol class="checklist">
+      <li>Choose a box on the map or a row in <strong>Steps</strong>. Try fewer minutes per visit. Watch the preview, then choose <strong>Apply change</strong>. A line lets you change the wait between steps.</li>
+      <li>Start with <strong>Test full capacity</strong> to see how much extra work could enter at a faster step. Existing work has priority. Use <strong>Today’s volume</strong> to see the savings with demand held steady, or <strong>Set weekly target</strong> to try a specific volume at the start of the process.</li>
+      <li>Look at <strong>Remaining gap / week</strong>. If work backs up, choose the suggested step and try a shorter time or extra staff hours. <strong>Business impact</strong> shows what the change costs in time and what it frees up.</li>
+    </ol>
+    <p>Choose a variant before editing to change just that route. The totals still cover every route. For an overall edit, check the prompt before replacing exceptions. <strong>Clear all edits</strong> resets the draft and assumptions across all routes, keeping saved scenarios.</p>
+    <details>
+      <summary>Save a scenario or compare options</summary>
+      <div class="details-body">
+        <p>The working draft lasts for this session. Save important changes before reanalyzing or reloading. You can inspect a saved plan and return to your draft. If a change would replace a different draft, check the confirmation first.</p>
+        <p>In Desktop or report edit mode, choose <strong>Save</strong>, name the scenario, then save the Power BI report. Each visual holds up to three saved scenarios. Everyone with report access can see them. Choose names suitable for that audience.</p>
+        <p>In reading view you can experiment and compare. Saving would change the shared report, so you need edit access to keep a plan. Use <strong>Compare</strong> inside Simulate to test the current process, draft and saved plans at the same workload. Opening a row keeps the comparison workload. Choose <strong>Restore saved inputs</strong> in the scenario menu to return to that plan’s own workload. The main Compare tab compares observed variants.</p>
+        <p>See <a href="../known-issues/#simulate">how capacity and time savings are estimated</a>.</p>
+      </div>
+    </details>
 
     <details>
       <summary>How Conformance works</summary>

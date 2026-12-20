@@ -37,6 +37,7 @@ REQUIRED_VIEWS = (
     "Bottlenecks",
     "Rework",
     "Improve",
+    "Simulate",
     "Cases",
     "Data Quality",
 )
@@ -194,8 +195,10 @@ require(
 )
 require(
     "loading indefinitely" in release_notes
-    and "all ten analytical views" in release_notes,
-    "Release Notes is missing the current dashboard-loading fix and validation scope",
+    and "all ten analytical views" in release_notes
+    and "all eleven analysis views" in release_notes
+    and "All eleven analysis and investigation views" in licensing,
+    "Retain dashboard history and document the current eleven views in Release Notes and Pricing",
 )
 for name, content in (
     ("Getting Started", getting_started),
